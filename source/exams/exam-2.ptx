@@ -1,25 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<!-- When creating a new activity, make a copy of this file with appropriate name -->
 <worksheet xml:id="exam-2-408">
   <title>Exam 2 - Math 408</title>
 
+  <!-- Optional introduction -->
   <introduction>
     <p>
-      For each of the following problems, you will state the solution of the problem as a theorem, and you will write a proof of the theorem.  Keep the following in mind.
+      For this exam, you will solve the problems given below with the following requirements.
       <ul>
         <li>
             <p>
-                All proofs must be written in complete sentences.
+                Each solution consists of a proof of the theorem implied by the problem.
             </p>
         </li>
         <li>
             <p>
-                If computations are a part of your proof, they must be written as part of the proof. Do not separate the computations from the explanations.
+                You must write your proof according to the writing criteria required in the homework assignments.
             </p>
         </li>
         <li>
             <p>
-                Your proof may not have any unproved steps.  All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.
+                All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.
             </p>
         </li>
       </ul>
@@ -30,29 +32,59 @@
   <exercise>
     <statement>
       <p>
-        (25 pts.) Suppose <m>a \equiv 7</m> (mod 9) and <m>b \equiv 5</m> (mod 9). Prove that <m>ab \equiv 8</m> (mod 9). 
+        (20 pts.) Prove that every infinite set contains a countably infinite subset.  Hint: Define the elements in your set recursively.
       </p>
     </statement>
   </exercise>
   <exercise>
     <statement>
-        <p>
-            (25 pts.)  Let <m>a</m>, <m>b</m>, and <m>c</m> be integers.  Prove that if <m>a \mid b</m>, and <m>a</m> does not divide <m>c</m>, then <m>a</m> does not divide <m>b+c</m>.
-        </p>
+      <p>
+        (25 pts.) Let <m>\{ b_{n} \}</m> be a sequence of nonnegative numbers that converges to <m>b</m>. Prove that the sequence <m>\{ \sqrt{b_{n}}\}</m> converges to <m>\sqrt{b}</m>. Hint: You will probably want to consider the cases <m>b=0</m> and <m>b \ne 0</m> separately.
+      </p>
     </statement>
   </exercise>
   <exercise>
     <statement>
-        <p>
-            (25 pts.) Suppose that <m>x</m> is a nonzero rational number and <m>y</m> is an irrational number (i.e. a real number that is not a rational number).  Prove that <m>xy</m> is an irrational number.
-        </p>
+      <p>
+        (25 pts.) Let <m>\{ x_{k} \}</m> be a Cauchy sequence that does not converge to zero. Prove that there exists an <m>N \in \mathbb{N}</m> and <m>\epsilon &gt;0</m> such that for all <m>k &gt; N</m>, we have <m>|x_{k}|&gt;\epsilon</m>. You <em>may not</em> use the fact that <m>\{ x_{k} \}</m> converges. You <em>must</em> use the definition of Cauchy sequences. Hint: I suggest a proof by contrapositive or contradiction.
+      </p>
     </statement>
   </exercise>
   <exercise>
     <statement>
-        <p>
-            (25 pts.) Suppose you have a system of buildings where each pair of buildings is connected by a one-way road.  Prove that there is a route that enables you to visit every building.
-        </p>
+      <p>
+        (30 pts.) Assume that <m>\{ x_{n} \}</m> is a bounded increasing sequence of rational numbers. Prove that, for each <m>k \ge 1</m>, there exists <m>B_{k} \in \mathbb{Q}</m> such that <m>B_{k}</m> is an upper bound of <m>\{ x_{n} \}</m> and such that <m>B_{k} - \frac{1}{k}</m> is not an upper bound of <m>\{ x_{n} \}</m>. You may not assume the Completeness Axiom, but you may use the fact that the integers are neither bounded above nor bounded below.
+      </p>
+      <p>
+        Here is some advice you may want to consider.
+        <ul>
+          <li>
+            <p>
+              You may use the fact (without proof) that for all <m>k \ge 1</m>, <m>\frac{1}{k}\le \frac{2}{k+1}</m>
+            </p>
+          </li>
+          <li>
+            <p>
+              I suggest determining <m>B_{k}</m> recursively, so you will likely be proving this by induction.
+            </p>
+          </li>
+          <li>
+            <p>
+              The Well-Ordering Principle will be helpful for determining <m>B_{1}</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              When you define <m>B_{k+1}</m>, you will probably want it to be <m>B_{k}</m> or <m>B_{k}-\frac{1}{k+1}</m>, depending on whether or not <m>B_{k}-\frac{1}{k+1}</m> is an upper bound for <m>\{ x_{n} \}</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              As I mentioned above, you will likely be proving this by induction, so make sure your induction hypothesis includes everything that you are both allowed to assume and will need to prove the inductive step.
+            </p>
+          </li>
+        </ul>
+      </p>
     </statement>
   </exercise>
 

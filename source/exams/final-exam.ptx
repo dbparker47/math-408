@@ -32,7 +32,7 @@
   <exercise>
     <statement>
         <p>
-            (50 pts.) Let <m>f: [a,b] \rightarrow \mathbb{R}</m> be a continous function. Our goal is to prove that <m>f</m> has a maximum. Let <m>R</m> be the range of <m>f</m>.
+            (50 pts.) Let <m>f: [a,b] \rightarrow \mathbb{R}</m> be a continuous function. Our goal is to prove that <m>f</m> has a maximum. Let <m>R</m> be the range of <m>f</m>.
             <ol>
                 <li>
                     <p>
