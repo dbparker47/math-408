@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- When creating a new activity, make a copy of this file with appropriate name -->
+<worksheet xml:id="final-exam-408">
+  <title>Final Exam - Math 408</title>
+
+  <!-- Optional introduction -->
+  <introduction>
+    <p>
+      For this exam, you will solve the problems given below with the following requirements.
+      <ul>
+        <li>
+            <p>
+                Each solution consists of a proof of the theorem implied by the problem.
+            </p>
+        </li>
+        <li>
+            <p>
+                You must write your proof according to the writing criteria required in the homework assignments.
+            </p>
+        </li>
+        <li>
+            <p>
+                All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.
+            </p>
+        </li>
+      </ul>
+    </p>
+  </introduction>
+
+  <!-- Exercises start here. -->
+  <exercise>
+    <statement>
+        <p>
+            (50 pts.) Let <m>f: [a,b] \rightarrow \mathbb{R}</m> be a continous function. Our goal is to prove that <m>f</m> has a maximum. Let <m>R</m> be the range of <m>f</m>.
+            <ol>
+                <li>
+                    <p>
+                        (25 pts.) We first prove <m>f</m> is bounded above. Assume for contradiction that <m>f</m> is unbounded above.
+                        <ol>
+                            <li>
+                                <p>
+                                    Prove that there is a sequence <m>\{ x_{n} \} \subseteq [a,b]</m> such that <m>\{ f(x_{n}) \}</m> is unbounded above.
+                               </p>
+                            </li>
+                            <li>
+                                <p>
+                                    Prove that <m>\{ x_{n} \}</m> has a convergent subsequence <m>\{ x_{p_n}\}</m>.
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    Use <m>\{ x_{p_n}\}</m> and <m>\{ f(x_{p_n}) \}</m> to prove a contradiction.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                      (4 pts.) Suppose <m>s =</m> sup<m>(R)</m>. Prove that there is a sequence <m>\{ x_{n} \} \subseteq [a,b]</m> such that <m>\{ f(x_{n}) \}</m> converges to <m>s</m>.
+                    </p>
+                </li>
+                <li>
+                <p>
+                  (8 pts.) Use what you proved above to prove that <m>f</m> has a maximum.
+                </p>
+                </li>
+            </ol>
+        </p>
+    </statement>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>
+        (50 pts.) Let <m>f: [a,b] \rightarrow{\mathbb{R}}</m> be a continuous function, and let <m>d \in{\mathbb{R}}</m> with <m>f(a) &lt; d &lt; f(b)</m>. Let <m>S = \{ x \in [a,b] : f(x) \leq d \}</m> and <m>T = \{ x \in [a,b] : f(x) \geq d \}</m>. Our goal is to prove that there exists <m>x \in [a,b]</m> with <m>f(x)=d</m>. You are free to choose either of <m>S</m> or <m>T</m> to prove this.
+        <ol>
+          <li>
+            <p>
+              (5 pts.) Prove that either <m>S</m> or <m>T</m> is bounded.
+            </p>
+          </li>
+          <li>
+            <p>
+              (17 pts.) Let <m>s =\sup(S)</m>, and <m>t=\inf(T)</m>. Prove either that there is a sequence <m>\{ s_{n} \}</m> with <m>s_{n} \in S</m> such that <m>s_{n}</m> converges to <m>s</m>, or that there is a sequence <m>\{ t_{n} \}</m> with <m>t_{n} \in T</m> such that <m>t_{n}</m> converges to <m>t</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+                (6 pts.) Use <m>\{ f(s_{n}) \}</m> to determine a useful upper bound of <m>f(s)</m>, or use <m>\{ f(t_{n}) \}</m> to determine a useful lower bound for <m>f(t)</m>. By <q>useful</q>, I mean a bound that will help you determine what either <m>f(s)</m> is equal to or what <m>f(t)</m> is equal to.
+            </p>
+          </li>
+          <li>
+            <p>
+                (6 pts.) Find a sequence <m>\{ x_{n} \} \subseteq (s,b]</m> that converges to <m>s</m> or <m>\{ y_{n} \} \subseteq [a,t)</m> that converges to <m>t</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+                (6 pts.) What can you say about <m>f(x_{n})</m> or <m>f(y_{n})</m>?
+            </p>
+          </li>
+          <li>
+            <p>
+                (10 pts.) Use what you found above to find either a useful lower bound of <m>f(s)</m> or a useful upper bound of <m>f(t)</m>. By <q>useful</q>, I mean a bound that tells you what either <m>f(s)</m> is equal to or what <m>f(t)</m> is equal to. Then prove <m>f(s)=d</m> or <m>f(t)=d</m>.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+  <exercise>
+    <statement>
+      <p>
+        For the remainder of the exam period, you may do either or both of the following.
+        <ol>
+            <li>
+                <p>
+                    Resubmit solutions to problems on exam 1, exam 2, or exam 3.  If you choose this option, you must bring a copy of your exam and write your solution on blank paper that I will provide.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Re-take any quizzes given during the semester.
+                </p>
+            </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+  <p>
+    Be aware of the following deadlines.
+    <ul>
+        <li>
+            <p>
+                All quiz re-takes must be done by the time I leave campus on Wednesday, 12/16.  You may take quizzes any time I am in my office.  My last final exam ends at 11:50 am on Wednesday.  If you want to take any quizzes after that, please make arrangements with me before I leave campus.
+            </p>
+        </li>
+        <li>
+            <p>
+                All portfolio submissions and homework assignment resubmissions are due Wednesday, 12/16 at 11:59 pm.  If you have an urgent reason that you need to turn in assignments later than that, please let me know.
+            </p>
+        </li>
+    </ul>
+  </p>
+
+</worksheet>
