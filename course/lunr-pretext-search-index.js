@@ -100,6 +100,132 @@ var ptx_lunr_docs = [
   "body": "  (25 pts.) Let with . Prove that there is an integer such that . Hint: Define an appropriate set, and use the Completeness axiom.   "
 },
 {
+  "id": "exam-2-408",
+  "level": "1",
+  "url": "exam-2-408.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Exam 2 - Math 408",
+  "body": " Exam 2 - Math 408    For this exam, you will solve the problems given below with the following requirements.   Each solution consists of a proof of the theorem implied by the problem.    You must write your proof according to the writing criteria required in the homework assignments.    All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.         (20 pts.) Prove that every infinite set contains a countably infinite subset. Hint: Define the elements in your set recursively.      (25 pts.) Let be a sequence of nonnegative numbers that converges to . Prove that the sequence converges to . Hint: You will probably want to consider the cases and separately.      (25 pts.) Let be a Cauchy sequence that does not converge to zero. Prove that there exists an and such that for all , we have . You may not use the fact that converges. You must use the definition of Cauchy sequences. Hint: I suggest a proof by contrapositive or contradiction.      (30 pts.) Assume that is a bounded increasing sequence of rational numbers. Prove that, for each , there exists such that is an upper bound of and such that is not an upper bound of . You may not assume the Completeness Axiom, but you may use the fact that the integers are neither bounded above nor bounded below.  Here is some advice you may want to consider.   You may use the fact (without proof) that for all ,     I suggest determining recursively, so you will likely be proving this by induction.    The Well-Ordering Principle will be helpful for determining .    When you define , you will probably want it to be or , depending on whether or not is an upper bound for .    As I mentioned above, you will likely be proving this by induction, so make sure your induction hypothesis includes everything that you are both allowed to assume and will need to prove the inductive step.       "
+},
+{
+  "id": "exam-2-408-3",
+  "level": "2",
+  "url": "exam-2-408.html#exam-2-408-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  (20 pts.) Prove that every infinite set contains a countably infinite subset. Hint: Define the elements in your set recursively.   "
+},
+{
+  "id": "exam-2-408-4",
+  "level": "2",
+  "url": "exam-2-408.html#exam-2-408-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  (25 pts.) Let be a sequence of nonnegative numbers that converges to . Prove that the sequence converges to . Hint: You will probably want to consider the cases and separately.   "
+},
+{
+  "id": "exam-2-408-5",
+  "level": "2",
+  "url": "exam-2-408.html#exam-2-408-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  (25 pts.) Let be a Cauchy sequence that does not converge to zero. Prove that there exists an and such that for all , we have . You may not use the fact that converges. You must use the definition of Cauchy sequences. Hint: I suggest a proof by contrapositive or contradiction.   "
+},
+{
+  "id": "exam-2-408-6",
+  "level": "2",
+  "url": "exam-2-408.html#exam-2-408-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  (30 pts.) Assume that is a bounded increasing sequence of rational numbers. Prove that, for each , there exists such that is an upper bound of and such that is not an upper bound of . You may not assume the Completeness Axiom, but you may use the fact that the integers are neither bounded above nor bounded below.  Here is some advice you may want to consider.   You may use the fact (without proof) that for all ,     I suggest determining recursively, so you will likely be proving this by induction.    The Well-Ordering Principle will be helpful for determining .    When you define , you will probably want it to be or , depending on whether or not is an upper bound for .    As I mentioned above, you will likely be proving this by induction, so make sure your induction hypothesis includes everything that you are both allowed to assume and will need to prove the inductive step.      "
+},
+{
+  "id": "exam-3-408",
+  "level": "1",
+  "url": "exam-3-408.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Exam 3 - Math 408",
+  "body": " Exam 3 - Math 408    For this exam, you will solve the problems given below with the following requirements.   Each solution consists of a proof of the theorem implied by the problem.    You must write your proof according to the writing criteria required in the homework assignments.    All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.      For any problem for which it is helpful, you may use the following theorem.   Let be a Cauchy sequence that does not converge to zero. Then there exists an and such that for all , we have .        (35 pts.) Prove the following field axioms for .   Distributive Property: For every , we have .    Additive Identity: There exists such that for all , we have .    Multiplicative Identity: There exists such that for all , we have .    Additive Inverse: Let be the additive identity from (a). For every , there exists such that .         Prove the following order axioms for .   Transitive Property: For all , if and , then .    Scaling: For all , if and , then .         Let be an increasing function, and let . Define and . If , prove that is continuous at . You may use the fact that .    "
+},
+{
+  "id": "exam-3-408-3-1",
+  "level": "2",
+  "url": "exam-3-408.html#exam-3-408-3-1",
+  "type": "Theorem",
+  "number": "1",
+  "title": "",
+  "body": "  Let be a Cauchy sequence that does not converge to zero. Then there exists an and such that for all , we have .   "
+},
+{
+  "id": "exam-3-408-4",
+  "level": "2",
+  "url": "exam-3-408.html#exam-3-408-4",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  (35 pts.) Prove the following field axioms for .   Distributive Property: For every , we have .    Additive Identity: There exists such that for all , we have .    Multiplicative Identity: There exists such that for all , we have .    Additive Inverse: Let be the additive identity from (a). For every , there exists such that .      "
+},
+{
+  "id": "exam-3-408-5",
+  "level": "2",
+  "url": "exam-3-408.html#exam-3-408-5",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Prove the following order axioms for .   Transitive Property: For all , if and , then .    Scaling: For all , if and , then .      "
+},
+{
+  "id": "exam-3-408-6",
+  "level": "2",
+  "url": "exam-3-408.html#exam-3-408-6",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Let be an increasing function, and let . Define and . If , prove that is continuous at . You may use the fact that .   "
+},
+{
+  "id": "final-exam-408",
+  "level": "1",
+  "url": "final-exam-408.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Exam - Math 408",
+  "body": " Final Exam - Math 408    For this exam, you will solve the problems given below with the following requirements.   Each solution consists of a proof of the theorem implied by the problem.    You must write your proof according to the writing criteria required in the homework assignments.    All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.         (50 pts.) Let be a continuous function. Our goal is to prove that has a maximum. Let be the range of .   (25 pts.) We first prove is bounded above. Assume for contradiction that is unbounded above.   Prove that there is a sequence such that is unbounded above.    Prove that has a convergent subsequence .    Use and to prove a contradiction.       (4 pts.) Suppose sup . Prove that there is a sequence such that converges to .    (8 pts.) Use what you proved above to prove that has a maximum.         (50 pts.) Let be a continuous function, and let with . Let and . Our goal is to prove that there exists with . You are free to choose either of or to prove this.   (5 pts.) Prove that either or is bounded.    (17 pts.) Let , and . Prove either that there is a sequence with such that converges to , or that there is a sequence with such that converges to .    (6 pts.) Use to determine a useful upper bound of , or use to determine a useful lower bound for . By useful , I mean a bound that will help you determine what either is equal to or what is equal to.    (6 pts.) Find a sequence that converges to or that converges to .    (6 pts.) What can you say about or ?    (10 pts.) Use what you found above to find either a useful lower bound of or a useful upper bound of . By useful , I mean a bound that tells you what either is equal to or what is equal to. Then prove or .         For the remainder of the exam period, you may do either or both of the following.   Resubmit solutions to problems on exam 1, exam 2, or exam 3. If you choose this option, you must bring a copy of your exam and write your solution on blank paper that I will provide.    Re-take any quizzes given during the semester.       Be aware of the following deadlines.   All quiz re-takes must be done by the time I leave campus on Wednesday, 12\/16. You may take quizzes any time I am in my office. My last final exam ends at 11:50 am on Wednesday. If you want to take any quizzes after that, please make arrangements with me before I leave campus.    All portfolio submissions and homework assignment resubmissions are due Wednesday, 12\/16 at 11:59 pm. If you have an urgent reason that you need to turn in assignments later than that, please let me know.     "
+},
+{
+  "id": "final-exam-408-3",
+  "level": "2",
+  "url": "final-exam-408.html#final-exam-408-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  (50 pts.) Let be a continuous function. Our goal is to prove that has a maximum. Let be the range of .   (25 pts.) We first prove is bounded above. Assume for contradiction that is unbounded above.   Prove that there is a sequence such that is unbounded above.    Prove that has a convergent subsequence .    Use and to prove a contradiction.       (4 pts.) Suppose sup . Prove that there is a sequence such that converges to .    (8 pts.) Use what you proved above to prove that has a maximum.      "
+},
+{
+  "id": "final-exam-408-4",
+  "level": "2",
+  "url": "final-exam-408.html#final-exam-408-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  (50 pts.) Let be a continuous function, and let with . Let and . Our goal is to prove that there exists with . You are free to choose either of or to prove this.   (5 pts.) Prove that either or is bounded.    (17 pts.) Let , and . Prove either that there is a sequence with such that converges to , or that there is a sequence with such that converges to .    (6 pts.) Use to determine a useful upper bound of , or use to determine a useful lower bound for . By useful , I mean a bound that will help you determine what either is equal to or what is equal to.    (6 pts.) Find a sequence that converges to or that converges to .    (6 pts.) What can you say about or ?    (10 pts.) Use what you found above to find either a useful lower bound of or a useful upper bound of . By useful , I mean a bound that tells you what either is equal to or what is equal to. Then prove or .      "
+},
+{
+  "id": "final-exam-408-5",
+  "level": "2",
+  "url": "final-exam-408.html#final-exam-408-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  For the remainder of the exam period, you may do either or both of the following.   Resubmit solutions to problems on exam 1, exam 2, or exam 3. If you choose this option, you must bring a copy of your exam and write your solution on blank paper that I will provide.    Re-take any quizzes given during the semester.      "
+},
+{
   "id": "writing-criteria",
   "level": "1",
   "url": "writing-criteria.html",
@@ -446,7 +572,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "hw-8-408.html#thm-old-hw",
   "type": "Theorem",
-  "number": "1",
+  "number": "2",
   "title": "",
   "body": "  Let be a Cauchy sequence that does not converge to zero. Then there exists an and such that for all , we have .   "
 },
@@ -536,7 +662,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "port-instructions.html#sample-theorem",
   "type": "Theorem",
-  "number": "2",
+  "number": "3",
   "title": "",
   "body": "  If and are odd integers, then is an odd integer.    Assume that and are odd integers. By the definition of odd integers, there are integers and such that and . We then have Since and are integers and the integers are closed under addition and multiplication, we have that is an integer. By the definition of odd integers, we can conclude that is odd, and so is odd. This completes the proof.   "
 },
@@ -626,7 +752,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-1.html#video-activity-irrational-number-4",
   "type": "In-Class Activities",
-  "number": "3",
+  "number": "4",
   "title": "Irrational Numbers.",
   "body": " Irrational Numbers     Consider , , , and .   Using our model of real numbers being displacements, show that all of the above numbers are real numbers. Hint: has already been established as a displacement.    Prove that each of the above numbers is an irrational number.       Prove that if , then is a displacement. Hint: Induction.    (Not on quiz) Prove that is irrational. You can assume it is a real number. Hint: Think exponentially.     "
 },
@@ -653,7 +779,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-3.html#video-activity-ordered-fields-4",
   "type": "In-Class Activities",
-  "number": "4",
+  "number": "5",
   "title": "Ordered Fields.",
   "body": " Ordered Fields  Let be an ordered field with . For the following, use only the ordered field axioms.     Prove that .    Prove that .    Prove that if and only if .    Prove that if and only if .    If and , prove that .    (Not on quiz) Prove that .    (Not on quiz) If and , prove that .    (Not on quiz) If and , prove that .     "
 },
@@ -662,7 +788,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-3.html#video-activity-inequalities-4",
   "type": "In-Class Activities",
-  "number": "5",
+  "number": "6",
   "title": "Inequalities.",
   "body": " Inequalities  Prove the following inequalities.     For all real numbers , .    Let , , , and be real numbers. Which of and is greater than or equal to the other? Hint: Subtract.     "
 },
@@ -689,7 +815,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-8.html#video-activity-abs-value-4",
   "type": "In-Class Activities",
-  "number": "6",
+  "number": "7",
   "title": "Absolute Value.",
   "body": " Absolute Value     Prove the following.                   if and only if .       Suppose that and that for all . What can be? Prove it.    Under what circumstances is ? What is (in terms of and ) in the other cases?     "
 },
@@ -698,7 +824,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-8.html#video-activity-intervals-4",
   "type": "In-Class Activities",
-  "number": "7",
+  "number": "8",
   "title": "Intervals.",
   "body": " Intervals     Determine whether or not each of the following is an interval. Prove it.    and .     or        Let and be intervals.   Find and such that is not an interval.    If has at least two elements, prove that is an interval.        "
 },
@@ -725,7 +851,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-10.html#video-activity-bounds-4",
   "type": "In-Class Activities",
-  "number": "8",
+  "number": "9",
   "title": "Upper &amp; Lower Bounds.",
   "body": " Upper & Lower Bounds     Consider the set .   Find three upper bounds of .    Find three lower bounds of .    How many upper bounds does have? How many lower bounds?       Suppose that a set .   Prove that if is bounded, then there exists such that for all . Hint: Consider the cases and separately.    Prove that if there exists such that for all , then is bounded.        "
 },
@@ -734,7 +860,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-10.html#video-activity-inf-sup-4",
   "type": "In-Class Activities",
-  "number": "9",
+  "number": "10",
   "title": "Infima &amp; Suprema.",
   "body": " Infima & Suprema     Find the supremum and infimum (if they exist) of each of the following sets, and prove your assertions. You may use the fact (which we will prove shortly) that for every real number , there exists some such that .         for some        Let be a set of integers with a supremum . Prove that . Hint: Consider what must be true about both and . Use the fact that if , then there are no integers between and .     "
 },
@@ -761,7 +887,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-15.html#video-activity-completeness-4",
   "type": "In-Class Activities",
-  "number": "10",
+  "number": "11",
   "title": "Completeness Axiom.",
   "body": " Completeness Axiom     Let . Prove that there exists an integer such that . Hint: Let . Can ?    Let be a set of real numbers that is bounded below.   Prove that the set is bounded above.    Use the Completeness Axiom on as well as your number smarts to prove that has an infimum.       If with , let . Use the completeness axiom to prove that there is some such that . Hint: If for all , what does that say about the set defined above?     "
 },
@@ -770,7 +896,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-15.html#video-activity-archimedean-4",
   "type": "In-Class Activities",
-  "number": "11",
+  "number": "12",
   "title": "Archimedean Property.",
   "body": " Archimedean Property      is neither bounded above nor bounded below. In other words, for each real number , there is an integer that is greater than and another integer that is smaller than .    Let . Then there exists such that .    Let with , and . Prove there is an integer such that .     "
 },
@@ -797,7 +923,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-17.html#video-activity-increasing-decreasing--4",
   "type": "In-Class Activities",
-  "number": "12",
+  "number": "13",
   "title": "Increasing &amp; Decreasing Functions.",
   "body": " Increasing & Decreasing Functions     Define by . Prove that is decreasing.    Define by . Prove that is increasing. Hint: When you compare and , you will want to consider what the signs of and are.    For a real-valued function, prove the following.    is increasing is decreasing.     is decreasing is increasing.     is increasing is decreasing.     is decreasing is increasing.        "
 },
@@ -806,7 +932,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-17.html#video-activity-increasing-bounded-4",
   "type": "In-Class Activities",
-  "number": "13",
+  "number": "14",
   "title": "Bounded Functions.",
   "body": " Bounded Functions     Determine whether each of the following functions are bounded above, bounded below, has a maximum value, or has a minimum value. You may use calculus reasoning to justify your answers.    , .     , . Hint: Complete the square.     , .       Let be a function, and let be the range of . Prove that has a maximum value if and only if sup . What is the maximum value of in this case?     "
 },
@@ -833,7 +959,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-22.html#video-activity-cardinality-4",
   "type": "In-Class Activities",
-  "number": "14",
+  "number": "15",
   "title": "Cardinality.",
   "body": " Cardinality     Which of the following is countable? Prove your answer.        Set of odd integers            Determine whether or not the following have the same cardinality, and prove your answer.    and      and     (Not on quiz) and . Hint: Use the set to take care of 2 like in #1(c). Then take care of the other numbers.       (Not on quiz) Prove that and have the same cardinality. Hint: Define your function piecewise. Define separate formulas for for , , , and . Then there is one more value of that I might have forgotten.     "
 },
@@ -842,7 +968,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-22.html#video-activity-cardinality-reals-4",
   "type": "In-Class Activities",
-  "number": "15",
+  "number": "16",
   "title": "Cardinality of the Real Numbers.",
   "body": " Cardinality of the Real Numbers  The following is an outline of the proof that the interval is uncountable. Fill in the details of the proof.     Consider the interval .   Find a closed interval inside that does not contain .    Find a closed interval inside that doesn't contain .    Let . Prove there is a closed interval inside that does not contain .    Let , and let . Prove there is a closed interval inside that does not contain .       Suppose , , etc. In general for all .   Which is bigger: or ? or ?    Which is bigger: or ? or ?    Let and . Are and bounded?    Let , . Which is bigger?       Assume that is onto. Let .   Is there a finite closed interval such that ?    Is there an interval such that ?    Continue defining for as above, and use them to prove a contradiction.        "
 },
@@ -869,7 +995,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-24.html#video-activity-uncountable-reals-4",
   "type": "In-Class Activities",
-  "number": "16",
+  "number": "17",
   "title": "Uncountability of the Real Numbers.",
   "body": " Uncountability of the Real Numbers  The following is an outline of the proof that the interval is uncountable. Fill in the details of the proof.     Consider the interval .   Find a closed interval inside that does not contain .    Find a closed interval inside that doesn't contain .    Let . Prove there is a closed interval inside that does not contain .    Let , and let . Prove there is a closed interval inside that does not contain .       Suppose , , etc. In general for all .   Which is bigger: or ? or ?    Which is bigger: or ? or ?    Let and . Are and bounded?    Let , . Which is bigger?       Assume that is onto. Let .   Is there a finite closed interval such that ?    Is there an interval such that ?    Continue defining for as above, and use them to prove a contradiction.        "
 },
@@ -896,7 +1022,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-29.html#video-activity-intro-sequences-4",
   "type": "In-Class Activities",
-  "number": "17",
+  "number": "18",
   "title": "Introduction to Sequences.",
   "body": " Introduction to Sequences     Determine what the following converge to, if anything. Prove your result.                Suppose that is a bounded increasing sequence. Must the sequence converge? If so, to what? What about bounded decreasing sequences?    Define the sequence by , and for all .   Prove that for all .    Prove that is monotone.    What can you conclude?    (Not on quiz) Can you find a sneaky way to find the limit of the sequence?        "
 },
@@ -905,7 +1031,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-9-29.html#video-activity-general-sequence-4",
   "type": "In-Class Activities",
-  "number": "18",
+  "number": "19",
   "title": "General Sequence Theorems.",
   "body": " General Sequence Theorems  Assume converges to and converges to . Determine what the following converge to and prove your result.           , where .          , where each and .     , where each and . Hint: Don't use the definition. Use #3 and #4 above.     "
 },
@@ -932,7 +1058,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-6.html#video-activity-squeeze-4",
   "type": "In-Class Activities",
-  "number": "19",
+  "number": "20",
   "title": "Squeeze Theorem.",
   "body": " Squeeze Theorem  Use the Squeeze Theorem to prove the following.     Prove that the sequence converges to zero. Hint: To find the upper bound, line up all the factors in the numerator with the factors in the denominator.    Let be a set of real numbers that is bounded above.   Explain why has a supremum .    For each , prove that there is a number that is bigger than .    Prove that converges to .       Let be a set of real numbers that is bounded below and has infimum . Prove that there is a sequence in that converges to .     "
 },
@@ -941,7 +1067,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-6.html#video-activity-subsequences-4",
   "type": "In-Class Activities",
-  "number": "20",
+  "number": "21",
   "title": "Subsequences.",
   "body": " Subsequences  For a sequence , let , , and .     Find all possible limits of subsequences for the following. This may include or .                     If for all , what kind of sequence is ?    If for all , what kind of sequence is ?    If for all , describe how to construct a decreasing subsequence of . Hint: Start with , and convince yourself that is not a lower bound for . Keep going.    If for all , describe how to construct an increasing subsequence of .     "
 },
@@ -968,7 +1094,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-8.html#video-activity-intro-cauchy-5",
   "type": "In-Class Activities",
-  "number": "21",
+  "number": "22",
   "title": "Introduction to Cauchy Sequences.",
   "body": " Introduction to Cauchy Sequences     Prove that is a Cauchy sequence using the definition.    Suppose that and are Cauchy sequences. Prove that is a Cauchy sequence.    Suppose that converges to the limit . Prove that is a Cauchy sequence.    Suppose that is a Cauchy sequence. Prove that is bounded. Hint: When you apply the definition of Cauchy sequence to an of your choice and set up , fix and see where must lie.     "
 },
@@ -977,7 +1103,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-8.html#video-activity-cauchy-converges-4",
   "type": "In-Class Activities",
-  "number": "22",
+  "number": "23",
   "title": "Convergence of Cauchy Sequences.",
   "body": " Convergence of Cauchy Sequences  The following are some problems leading to the result that being convergent and being Cauchy are equivalent.     Let with .   If is bounded above, which is bigger, sup or sup ? Prove.    If is bounded below, which is bigger, inf or inf ? Prove.       Let be a bounded sequence, let . Define inf and sup .   Prove that is an increasing sequence.    Prove that is a decreasing sequence.    Prove that and are bounded.       Let be a Cauchy sequence, and let and be as in #2. Let .   Prove that converges to some number .    Prove that converges to some number .    Let . Prove there exists such that .    Let . Prove there exists such that .    Prove that converges to or prove that converges to (your choice). Hint: Use the facts that is Cauchy; that either converges to or converges to ; either (c) or (d); and some triangle inequality magic.        "
 },
@@ -1004,7 +1130,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-13.html#video-activity-cauchy-converges-2-4",
   "type": "In-Class Activities",
-  "number": "23",
+  "number": "24",
   "title": "Convergence of Cauchy Sequences.",
   "body": " Convergence of Cauchy Sequences  The following are some problems leading to the result that being convergent and being Cauchy are equivalent.     Let with .   If is bounded above, which is bigger, sup or sup ? Prove.    If is bounded below, which is bigger, inf or inf ? Prove.       Let be a bounded sequence, let . Define inf and sup .   Prove that is an increasing sequence.    Prove that is a decreasing sequence.    Prove that and are bounded.       Let be a Cauchy sequence, and let and be as in #2. Let .   Prove that converges to some number .    Prove that converges to some number .    Let . Prove there exists such that .    Let . Prove there exists such that .    Prove that converges to or prove that converges to (your choice). Hint: Use the facts that is Cauchy; that either converges to or converges to ; either (c) or (d); and some triangle inequality magic.        "
 },
@@ -1031,7 +1157,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-15.html#video-activity-lim-inf-sup-4",
   "type": "In-Class Activities",
-  "number": "24",
+  "number": "25",
   "title": "Limit Inferior &amp; Limit Superior.",
   "body": " Limit Inferior & Limit Superior  For a sequence , recall , inf , sup , , and .     Find the limit inferior and limit superior of the following sequences.                     Prove that for each , .    Use the Squeeze Theorem to prove that if , then converges. What number does converge to?    If converges, prove it converges to . Hint: Use the fact that is a Cauchy sequence.    If converges, prove it converges to .    If converges, what can you say about and ?     "
 },
@@ -1040,7 +1166,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-15.html#video-activity-rep-real-4",
   "type": "In-Class Activities",
-  "number": "25",
+  "number": "26",
   "title": "Representing Real Numbers.",
   "body": " Representing Real Numbers  We say that a Cauchy sequence of rational numbers  represents the real number if converges to . For the following problems, do not worry about proofs. Use these exercises to develop your intuition. But be able to explain why you make the choices you make.     For each of the real numbers and , find three Cauchy sequences of rational numbers that represent the number.    If is a sequence of rational numbers that represents the real number , find two other rational sequences that represent .    For each of and , use your calculator to find the first eight terms of a Cauchy sequence of rational numbers representing the given real number. Note: If you are willing to look back at your Calculus 2 experience, you may be able to find an entire sequence that represents .    For each real number , use your experience in #3 to describe how you could construct a Cauchy sequence of rational numbers representing .    Describe a test for whether or not the rational Cauchy sequences and represent the same real number. This test should be understandable to someone who doesn't know what irrational numbers are (but does know all about sequences).     "
 },
@@ -1067,7 +1193,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-20.html#video-activity-equiv-cauchy-4",
   "type": "In-Class Activities",
-  "number": "26",
+  "number": "27",
   "title": "Equivalent Cauchy Sequences.",
   "body": " Equivalent Cauchy Sequences  Let be the set of all Cauchy sequences of rational numbers. Let and be sequences in . define precisely when the sequence converges to .     Consider the sequences and .   Give an intuitive reason why .    Prove that . You may use the fact that and both converge to 0.       Let be a Cauchy sequence, and let be a subsequence. Prove that .    Recall that an equivalence relation is a relation that satisfies the reflexive property , the symmetric property , and the transitive property . For each of these properties, state what you must assume and what you must show to prove that is an equivalence relation.    Prove that is an equivalence relation.     "
 },
@@ -1076,7 +1202,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-20.html#video-activity-equiv-arithmetic-4",
   "type": "In-Class Activities",
-  "number": "27",
+  "number": "28",
   "title": "Real Number Arithmetic.",
   "body": " Real Number Arithmetic  Let be the set of all Cauchy sequences of rational numbers. Let be the set of equivalence classes of under the equivalence relation we defined previously.     Let (so and are equivalence classes whose elements are Cauchy sequences of rational numbers). How would you define ? Describe it as a process, and make sure that your answer is in as defined above.    Let . How would you define ? Describe it as a process, and make sure that your answer is in as defined above.    Suppose that and are Cauchy sequences such that and .   What is your guess for ?    Suppose you use the sequences and as representatives of and . Prove that is the same as your guess in part (a).       Explain how the addition and multiplication defined in #1 and #2 could potentially be ambiguous.    (Not on quiz) Explain what you must assume and what you must prove in order for addition in to be well defined. Then try proving that addition is well defined.    (Not on quiz) Prove as many of the field axioms as you can for with addition and multiplication defined above. You may use the fact that is a field.     "
 },
@@ -1103,7 +1229,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-22.html#video-activity-equiv-arithmetic-2-4",
   "type": "In-Class Activities",
-  "number": "28",
+  "number": "29",
   "title": "Real Number Arithmetic.",
   "body": " Real Number Arithmetic  Let be the set of all Cauchy sequences of rational numbers. Let be the set of equivalence classes of under the equivalence relation we defined previously.     Let (so and are equivalence classes whose elements are Cauchy sequences of rational numbers). How would you define ? Describe it as a process, and make sure that your answer is in as defined above.    Let . How would you define ? Describe it as a process, and make sure that your answer is in as defined above.    Suppose that and are Cauchy sequences such that and .   What is your guess for ?    Suppose you use the sequences and as representatives of and . Prove that is the same as your guess in part (a).       Explain how the addition and multiplication defined in #1 and #2 could potentially be ambiguous.    (Not on quiz) Explain what you must assume and what you must prove in order for addition in to be well defined. Then try proving that addition is well defined.    (Not on quiz) Prove as many of the field axioms as you can for with addition and multiplication defined above. You may use the fact that is a field.     "
 },
@@ -1112,7 +1238,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-10-22.html#video-activity-arithmetic-order-4",
   "type": "In-Class Activities",
-  "number": "29",
+  "number": "30",
   "title": "Order Relation on Real Numbers.",
   "body": " Order Relation on Real Numbers  Let be the set of all Cauchy sequences of rational numbers. Let be the set of equivalence classes of under the equivalence relation we defined previously.     Consider the real numbers and . Determine whether , , or . Then prove it.    (Not on quiz) Explain what you must assume and what you must prove in order for to be well defined. Then try proving that is well defined.    (Not on quiz) Prove as many of the ordered field axioms that pertain to order as you can for . You may use the fact that is an ordered field.     "
 },
@@ -1139,7 +1265,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-3.html#video-activity-construct-completeness-4",
   "type": "In-Class Activities",
-  "number": "30",
+  "number": "31",
   "title": "Completeness Axiom.",
   "body": " Completeness Axiom  Let be a set of real numbers that is bounded above by a real number .     Let's get familiar with how we construct the supremum of .   Use the Well-Ordering Principle to prove that there is a smallest integer that is an upper bound of .    Prove that is not an upper bound of .    When should we choose and when should be choose ?    Prove is not an upper bound of .    How should be choose from among and ? Prove that is not an upper bound of .    Do the same as above for and and, in general . You will probably define recursively.    Prove that is decreasing.    Try proving that is bounded. Hint: Let , and use the sequence to find a lower bound for all the 's.       Here is a sliver of proving that every ordered field that contains and satisfies the Completeness Axiom is equivalent to the real numbers we constructed with Cauchy sequences. Let be our real numbers, and let be an ordered field that contains and satisfies the Completeness Axiom. We seek to find a function that takes each number in to the number in that plays the same role.   Let be in . Find a set of rational numbers that is the supremum of. Prove your result.    In the set you found above, can you find a sequence of rational numbers that converges to ? You will probably need to define it recursively.    Prove your sequence in (b) is Cauchy.    Determine what is based on your work in (a)--(c).    Prove is well defined.        "
 },
@@ -1166,7 +1292,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-5.html#video-activity-construct-completeness-2-4",
   "type": "In-Class Activities",
-  "number": "31",
+  "number": "32",
   "title": "Completeness Axiom.",
   "body": " Completeness Axiom  Let be a set of real numbers that is bounded above by a real number .     Let's get familiar with how we construct the supremum of .   Use the Well-Ordering Principle to prove that there is a smallest integer that is an upper bound of .    Prove that is not an upper bound of .    When should we choose and when should be choose ?    Prove is not an upper bound of .    How should be choose from among and ? Prove that is not an upper bound of .    Do the same as above for and and, in general . You will probably define recursively.    Prove that is decreasing.    Try proving that is bounded. Hint: Let , and use the sequence to find a lower bound for all the 's.       Here is a sliver of proving that every ordered field that contains and satisfies the Completeness Axiom is equivalent to the real numbers we constructed with Cauchy sequences. Let be our real numbers, and let be an ordered field that contains and satisfies the Completeness Axiom. We seek to find a function that takes each number in to the number in that plays the same role.   Let be in . Find a set of rational numbers that is the supremum of. Prove your result.    In the set you found above, can you find a sequence of rational numbers that converges to ? You will probably need to define it recursively.    Prove your sequence in (b) is Cauchy.    Determine what is based on your work in (a)--(c).    Prove is well defined.        "
 },
@@ -1175,7 +1301,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-5.html#video-activity-intro-limits-4",
   "type": "In-Class Activities",
-  "number": "32",
+  "number": "33",
   "title": "Introduction to Limits.",
   "body": " Introduction to Limits     For each of the following, guess , and for , determine inequalities involving for which .    , .     ,      arbitrary,      ,        Use the definition of limits to prove your guesses for the limits in #1 are correct. Hint: For (b) and (d), start by demanding .    Let and assume .   If , prove that there is some such that .    Use the above with to prove that . Hint: Use to solve for .    If , prove that there is some such that .    Use the above with to prove that .    What does this say about ?       State precisely what it means for not to exist.     "
 },
@@ -1202,7 +1328,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-10.html#video-activity-intro-limits-2-4",
   "type": "In-Class Activities",
-  "number": "33",
+  "number": "34",
   "title": "Introduction to Limits.",
   "body": " Introduction to Limits     For each of the following, guess , and for , determine inequalities involving for which .    , .     ,      arbitrary,      ,        Use the definition of limits to prove your guesses for the limits in #1 are correct. Hint: For (b) and (d), start by demanding .    Let and assume .   If , prove that there is some such that .    Use the above with to prove that . Hint: Use to solve for .    If , prove that there is some such that .    Use the above with to prove that .    What does this say about ?       State precisely what it means for not to exist.     "
 },
@@ -1211,7 +1337,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-10.html#video-activity-sequence-limits-4",
   "type": "In-Class Activities",
-  "number": "34",
+  "number": "35",
   "title": "Sequences for Determining Limits.",
   "body": " Sequences for Determining Limits  Use our result on using sequences to determine limits to solve the following.     Suppose and . Determine the following and prove your guess.                          Let Prove that does not exist without using the definition. Hint: Look at sequences approaching 1 from the left and from the right.    Let , , and be functions defined on an open interval , and let . Suppose also that , , and for all . Prove that .     "
 },
@@ -1238,7 +1364,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-12.html#video-activity-continuous-4",
   "type": "In-Class Activities",
-  "number": "35",
+  "number": "36",
   "title": "Continuous Functions.",
   "body": " Continuous Functions  Use the definition of continuous functions to solve the following.     Prove that the following functions are continuous at , where is any real number.    , where and are constants.            Assume that exists. Prove that is continuous at .    Let and be continuous at . Prove    is continuous at .     is continuous at .       Suppose is continuous at and is continuous at . Then is continuous at .     "
 },
@@ -1265,7 +1391,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-17.html#video-activity-uniform-cont-4",
   "type": "In-Class Activities",
-  "number": "36",
+  "number": "37",
   "title": "Uniform Continuity.",
   "body": " Uniform Continuity  Use the definition of uniformly continuous functions to solve the following.     Prove that given by is uniformly continuous on . Hint: The 2 and the 7 are important here.    We now seek to prove that given by is not uniformly continuous on . Let .   Suppose you have a such that for all , if , then . For each , find an that satisfies .    For the you found above, how big must be in order for ? What can you conclude?       (Not on quiz) Let be given by . Prove that is uniformly continuous on .    (Not on quiz) Let , and suppose for all . Prove that is uniformly continuous on .     "
 },
@@ -1274,7 +1400,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-17.html#video-activity-cont-closed-interval-4",
   "type": "In-Class Activities",
-  "number": "37",
+  "number": "38",
   "title": "Continuous Functions on Closed Intervals.",
   "body": " Continuous Functions on Closed Intervals  Let be a continuous function, and let . Recall that for each , we say that is acceptable if whenever we have .     Suppose that there exists some that is acceptable for all . Prove that is uniformly continuous.    Suppose that there is no that is acceptable for all .   For each , we know that cannot be acceptable for all (although it can be acceptable for some of them). State precisely what this means.    For each , let be the you found in (a), and let be the you found in (a). Prove that the sequence is bounded.    Prove that has a convergent subsequence , and prove that converges to the same number as . Hint: .    Find the limit of . Can you find the contradiction?        "
 },
@@ -1301,7 +1427,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-19.html#video-activity-intro-evt-4",
   "type": "In-Class Activities",
-  "number": "38",
+  "number": "39",
   "title": "Introduction to Extreme Value Theorem.",
   "body": " Introduction to Extreme Value Theorem  Let be a continous function.     Let be a bounded set of real numbers, with and .   Prove that there is a sequence with each that converges to . Hint: Look at .    Prove that there exists a sequence with each that converges to . Hint: Look at .       Assume that is unbounded from above.   Try to construct a sequence such that converges to . Hint: Try to choose to be large in such a way that keeps getting larger as gets larger.    Is bounded? Does it converge? Is there a subsequence that converges?    Let be the convergent subsequence you found in (b). What does  converge to? What does this tell you?    What do you do if is unbounded from below?       Let be a continuous function, and let be the range of .   Suppose . Prove that there is a sequence in that converges to .    Prove that there is a sequence such that converges to .    Prove there is a subsequence of (say ) that converges to some . What is ?    If exists, prove that .        "
 },
@@ -1328,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-11-24.html#video-activity-intro-ivt-4",
   "type": "In-Class Activities",
-  "number": "39",
+  "number": "40",
   "title": "Introduction to Intermediate Value Theorem.",
   "body": " Introduction to Intermediate Value Theorem     Let be a continuous function, and let with .   Draw a picture of this situation, along with some possible graphs for .    Let be the first value of where and be the last value of where . What is true about on ? What about on ?    Define and . What is in your pictures? What is in your pictures?       Let , , and be as above. Define , and .   Prove that and are bounded.    Prove that there are sequences and with each and each such that and .    What do and converge to?    What is the largest possible value of ?    What is the smallest possible value of ?    What is true about all elements of ? What about ?    Use what you found above to determine and .        "
 },
@@ -1355,7 +1481,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-12-1.html#video-activity-ivt-2-4",
   "type": "In-Class Activities",
-  "number": "40",
+  "number": "41",
   "title": "Intermediate Value Theorem.",
   "body": " Intermediate Value Theorem     Let be a continuous function, and let with .   Draw a picture of this situation, along with some possible graphs for .    Let be the first value of where and be the last value of where . What is true about on ? What about on ?    Define and . What is in your pictures? What is in your pictures?       Let , , and be as above. Define , and .   Prove that and are bounded.    Prove that there are sequences and with each and each such that and .    To what do and converge?    What is the largest possible value of ?    What is the smallest possible value of ?    What is true about all elements of ? What about ?    Use what you found above to determine and .        "
 },
@@ -1364,7 +1490,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "prep-12-1.html#video-activity-differentiation-4",
   "type": "In-Class Activities",
-  "number": "41",
+  "number": "42",
   "title": "Derivative.",
   "body": " Derivative  This section will not be assessed on a quiz or the final exam, but I wanted to let you know how our work contributes to differential calculus.     Compute from the limit definition.    ,      ,        Suppose that exists. Prove that is continuous at . Hint: Prove that .    Suppose we know and . Find , where    , a constant.                 Let . Suppose you know and .   What are the dimensions of a rectangle with area ? What about ?    Carefully draw one of the above rectangles inside the other and find a formula for . Verify the formula algebraically.    Use your result in (b) to find .       Let , and suppose you know and . Compute . Hint: Use #3(c) and #4.     "
 },
@@ -1400,7 +1526,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "rep-reals-reading.html#rep-reals-reading-9",
   "type": "Example",
-  "number": "42",
+  "number": "43",
   "title": "",
   "body": "  Consider the sequence . We know this sequence converges to 0, so this is a Cauchy sequence that represents the number 0.   "
 },
@@ -1418,7 +1544,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "equiv-cauchy-reading.html#def-relation",
   "type": "Definition",
-  "number": "43",
+  "number": "44",
   "title": "",
   "body": "  A relation on a set is a rule that tells us when two elements of are related. If we let the symbol represent this rule, and if we let , then the statement means that is related to under the relation.   "
 },
@@ -1427,7 +1553,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "equiv-cauchy-reading.html#def-equiv-rel",
   "type": "Definition",
-  "number": "44",
+  "number": "45",
   "title": "",
   "body": "  Let be a set, and let be a relation on . We say that is an equivalence relation precisely when $\\sim$ satisfies the following properties.    Reflexive Property : For all , we have .     Symmetric Property : Let . If , then .     Transitive Property : Let . If and , then .      "
 },
@@ -1436,7 +1562,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "equiv-cauchy-reading.html#def-equiv-class",
   "type": "Definition",
-  "number": "45",
+  "number": "46",
   "title": "",
   "body": "  Let be a set, and let be an equivalence relation on . For each , we define the equivalence class containing as .   "
 },
@@ -1454,7 +1580,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "arith-reading.html#arith-reading-3",
   "type": "Example",
-  "number": "46",
+  "number": "47",
   "title": "",
   "body": "  Let us figure out what the real number is. Recall that has a decimal representation . This decimal representation is actually a Cauchy sequence in disguise. If we take the sequence , this is a sequence that converges to . In the way we defined our real numbers, the above Cauchy sequence represents the number . So what is ? It is the equivalence class that contains this representative Cauchy sequence. In symbols, . We can do the same thing for every real number.   "
 },
@@ -1472,7 +1598,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "order-reading.html#def-",
   "type": "Definition",
-  "number": "47",
+  "number": "48",
   "title": "",
   "body": "  Let and be real numbers. We say that if both and there exists such that for all we have .   "
 },
@@ -1481,7 +1607,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "order-reading.html#subsec-define-relation-6",
   "type": "Example",
-  "number": "48",
+  "number": "49",
   "title": "",
   "body": "  Consider the real numbers and . For every value of , we have . However, we do not have . In fact, the two numbers are equal (you can check this using the definition or note that each of the representative Cauchy sequences has a limit of 1).   "
 },
@@ -1508,7 +1634,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "complete-reading.html#thm-arch-rational",
   "type": "Theorem",
-  "number": "49",
+  "number": "50",
   "title": "",
   "body": "  The following are true.   The Archimedean Principle holds on the rational numbers without assuming the Completeness Axiom.    For every , there exists with .       I will give an outline of the proof strategies for each of these and let you fill in the details. For , we assume with and show that there exists with . Since , we can write , , where . Since , we can assume . Working backwards and doing some fun algebra (including clearing the denominators), the inequality is equivalent to . We can then set , which can be used (along with the order axioms) to prove the inequality.  For , part implies in the case (just let in ). When is irrational, for each , there is an integer with since is rational. Since is Cauchy, there is some with for all . Just let and prove that .   "
 },
@@ -1517,7 +1643,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "complete-reading.html#axiom-well-order",
   "type": "Axiom",
-  "number": "50",
+  "number": "51",
   "title": "",
   "body": "  (Well-Ordering Principle) Every nonempty set of integers that is bounded below has a smallest element.   "
 },
@@ -1526,7 +1652,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "complete-reading.html#thm-cauchy-prop",
   "type": "Theorem",
-  "number": "51",
+  "number": "52",
   "title": "",
   "body": "  Let be defined as above. Then   Each is a rational number.     is a decreasing sequence.    For each , is an upper bound of and is not an upper bound of .      "
 },
@@ -1535,7 +1661,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "complete-reading.html#thm-x-sup",
   "type": "Theorem",
-  "number": "52",
+  "number": "53",
   "title": "",
   "body": "  Let . Then .    The theorem is a little statement, but we actually have to prove three big claims.    .     is an upper bound of .    Any real number smaller than is not an upper bound of .     For , we need to prove that is Cauchy. We already know that is decreasing. You proved in Homework #6 that any bounded monotone sequence is Cauchy (actually, you proved it for increasing sequences, but a mirror-image proof works for decreasing sequences). We thus only need to prove that is bounded below. If we take some , we have , where is Cauchy. Since each is an upper bound of , we have for all . So for each , either or there exists some such that for all , we have . Note that this is just applying the definition of and letting represent . In either case, each is bounded below by any lower bound of . Note that is bounded below since it is Cauchy. That means is bounded below as well, so it is Cauchy and .  For , we assume and show that . As before, we note that each is an upper bound of , so . We will be a little more careful with notation, and note that this means, for each , either or there exists such that for all , we have .  If we ever have , recall that is a decreasing sequence, so for all , we have . But also recall that is an upper bound for , and so . We then have . This implies that . Thus, for all , and so the sequence converges to . It follows that , and so .  This leaves the case that for all , there exists such that whenever , we have . Now we do a little subsequence magic by defining . We proved that subsequences are equivalent to the original sequences, so . By the way we derived , we also have . By the definition of the order relation, this implies , which proves that is an upper bound for .  Finally, we must prove that any real number less than is not an upper bound for . Let with . For contradiction, assume is an upper bound for . Recall that each is not an upper bound for . Since is an upper bound, this implies . By the definition of the order relation, for each , there exists such that for all , we have . As in , we let , and it follows that . But by how we determined the , we have .  We have , which means that there exists some such that . Putting our inequalities together, we get , which implies . By the Squeeze Theorem, we get , which means that . This contradicts our assumption that , which completes the proof.   "
 },
