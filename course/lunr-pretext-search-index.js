@@ -151,7 +151,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Exam 3 - Math 408",
-  "body": " Exam 3 - Math 408    For this exam, you will solve the problems given below with the following requirements.   Each solution consists of a proof of the theorem implied by the problem.    You must write your proof according to the writing criteria required in the homework assignments.    All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.      For any problem for which it is helpful, you may use the following theorem.   Let be a Cauchy sequence that does not converge to zero. Then there exists an and such that for all , we have .        (35 pts.) Prove the following field axioms for .   Distributive Property: For every , we have .    Additive Identity: There exists such that for all , we have .    Multiplicative Identity: There exists such that for all , we have .    Additive Inverse: Let be the additive identity from (a). For every , there exists such that .         Prove the following order axioms for .   Transitive Property: For all , if and , then .    Scaling: For all , if and , then .         Let be an increasing function, and let . Define and . If , prove that is continuous at . You may use the fact that .    "
+  "body": " Exam 3 - Math 408    For this exam, you will solve the problems given below with the following requirements.   Each solution consists of a proof of the theorem implied by the problem.    You must write your proof according to the writing criteria required in the homework assignments.    All steps must be justified by definitions, your previously proven steps, or by facts we proved in class or in videos.      For any problem for which it is helpful, you may use the following theorem.   Let be a Cauchy sequence that does not converge to zero. Then there exists an and such that for all , we have .        (35 pts.) Prove the following field axioms for .   Distributive Property: For every , we have .    Additive Identity: There exists such that for all , we have .    Multiplicative Identity: There exists such that for all , we have .    Additive Inverse: Let be the additive identity from (b). For every , there exists such that .         Prove the following order axioms for .   Transitive Property: For all , if and , then .    Scaling: For all , if and , then .         Let be an increasing function, and let . Define and . If , prove that is continuous at . You may use the fact that .    "
 },
 {
   "id": "exam-3-408-3-1",
@@ -169,7 +169,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  (35 pts.) Prove the following field axioms for .   Distributive Property: For every , we have .    Additive Identity: There exists such that for all , we have .    Multiplicative Identity: There exists such that for all , we have .    Additive Inverse: Let be the additive identity from (a). For every , there exists such that .      "
+  "body": "  (35 pts.) Prove the following field axioms for .   Distributive Property: For every , we have .    Additive Identity: There exists such that for all , we have .    Multiplicative Identity: There exists such that for all , we have .    Additive Inverse: Let be the additive identity from (b). For every , there exists such that .      "
 },
 {
   "id": "exam-3-408-5",
