@@ -62,7 +62,7 @@
           </li>
           <li>
             <p>
-              Additive Inverse: Let <m>Z</m> be the additive identity from (a). For every <m>X \in \mathbb{R}</m>, there exists <m>Y \in \mathbb{R}</m> such that <m>X+Y=Z</m>.
+              Additive Inverse: Let <m>Z</m> be the additive identity from (b). For every <m>X \in \mathbb{R}</m>, there exists <m>Y \in \mathbb{R}</m> such that <m>X+Y=Z</m>.
             </p>
           </li>
         </ol>
